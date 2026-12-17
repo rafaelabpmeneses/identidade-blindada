@@ -159,11 +159,21 @@ footer .w{display:flex;justify-content:space-between;align-items:center;gap:20px
 @media(max-width:900px){.frag{justify-self:stretch}.fg{grid-auto-rows:86px;gap:8px}}
 
 /* topo com imagem */
-.topo{background:#01445a;margin:0;position:relative}
-.topo img{display:block;width:100%;height:auto}.topo-cta{position:absolute;left:4.6%;top:66.5%;width:35%;height:10.5%;border-radius:999px}.topo-cta:focus-visible{outline:3px solid #5CE1E6;outline-offset:2px}
-.topo-tx{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-@media(max-width:1px){.topo-tx{position:static;width:auto;height:auto;overflow:visible;clip:auto;color:#fff;padding:6px 22px 40px}
-.topo-tx h1{font-size:clamp(34px,9vw,44px);line-height:1.05}.topo-tx h1 b{color:#5CE1E6}.topo-tx p{font-size:18px;opacity:.85;margin-top:14px}}
+.topo{background:#013c4e;margin:0;position:relative;color:#F0EFEA;font-family:'Glacial',sans-serif}
+.topo picture,.topo img{display:block;width:100%;height:auto}
+.topo-tx{position:absolute;left:4.9%;top:15%;width:45%}
+.topo-tx h1{font-size:3.55vw;line-height:1.02;font-weight:700;letter-spacing:-.02em;margin:0;color:#F0EFEA}
+.topo-tx h1 b{color:#5CE1E6;display:block;position:relative;padding-bottom:.32em}
+.topo-tx h1 b:after{content:"";position:absolute;left:.1em;bottom:0;width:62%;height:.12em;background:#FF5501;border-radius:99px;transform:rotate(-1deg)}
+.topo-tx p{font-size:2.5vw;line-height:1.15;margin:1.1em 0 0;font-weight:400}
+.topo-tx p b{color:#FF5501;display:block;font-weight:700}
+.topo-btn{display:inline-flex;align-items:center;gap:.8em;margin-top:1.4em;padding:.55em 1.3em;border:3px solid #5CE1E6;border-radius:999px;color:#F0EFEA;font-weight:700;font-size:1.9vw;text-decoration:none;transition:background .2s}
+.topo-btn:hover,.topo-btn:focus-visible{background:rgba(92,225,230,.14);outline:none}
+.topo-btn i{color:#FF5501;font-style:normal;font-size:1.35em;line-height:1}
+.topo-tag{position:absolute;left:4.9%;top:90.2%;font-size:1.05vw;letter-spacing:.32em;text-transform:uppercase;margin:0}
+@media(max-width:760px){.topo-tx,.topo-tag{position:static;width:auto}
+.topo-tx{padding:8px 22px 8px}.topo-tx h1{font-size:clamp(32px,9.4vw,42px)}.topo-tx p{font-size:clamp(21px,6vw,26px)}
+.topo-btn{font-size:18px;min-height:48px}.topo-tag{padding:22px 22px 30px;font-size:11px;letter-spacing:.24em;opacity:.85}}
 </style>
 </head>
 <body>
@@ -172,8 +182,9 @@ footer .w{display:flex;justify-content:space-between;align-items:center;gap:20px
 <a class="btn" href="#raio-x">Diagnóstico grátis</a></div></nav>
 
 <header class="topo" id="topo">
-<img src="img/hero-topo2.jpg" alt="Você reconheceria sua marca, mesmo sem ver o nome? Uma marca diz muito, e a sua diz o quê? Batata frita, balde de frango, garrafa de refrigerante, notebook e copo de café reconhecidos sem nome." width="2000" height="1125" fetchpriority="high"><a class="topo-cta" href="#raio-x" aria-label="Vamos pensar juntos: pedir diagnóstico grátis"></a>
-<div class="topo-tx"><h1>Você reconheceria sua marca, mesmo <b>sem ver o nome?</b></h1><p>Uma marca diz muito, e a sua diz o quê?</p></div>
+<picture><source media="(max-width:760px)" srcset="img/hero-topo3-m.jpg"><img src="img/hero-topo3.jpg" alt="Embalagem vermelha de batata frita, balde listrado de frango, garrafa de refrigerante, notebook prateado e copo de café com círculo verde: marcas reconhecidas sem mostrar o nome" width="2000" height="1126" fetchpriority="high"></picture>
+<div class="topo-tx"><h1>Você reconheceria sua marca, mesmo <b>sem ver o nome?</b></h1><p>Uma marca diz muito, <b>e a sua diz o quê?</b></p><a class="topo-btn" href="#raio-x">Vamos pensar juntos! <i aria-hidden="true">→</i></a></div>
+<p class="topo-tag">Branding · Marca · Cultura · Conexão</p>
 </header>
 
 <section id="problema"><div class="w">
